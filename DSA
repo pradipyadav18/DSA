@@ -1,0 +1,692 @@
+# Complete DSA Syllabus for FAANG Preparation
+## 90-Day Comprehensive Plan
+
+---
+
+## Phase 1: Foundations (Days 1-20)
+
+### Week 1: Arrays & Strings
+
+**Day 1: Array Basics**
+- Topics: Array traversal, insertion, deletion, searching
+- Practice:
+  - Easy: Two Sum, Remove Duplicates from Sorted Array, Best Time to Buy and Sell Stock
+  - Medium: Rotate Array, Product of Array Except Self
+  - Total: 5-7 problems
+
+**Day 2: Array Advanced**
+- Topics: Sliding window technique, prefix sum
+- Practice:
+  - Easy: Maximum Subarray
+  - Medium: Subarray Sum Equals K, Maximum Average Subarray, Minimum Size Subarray Sum
+  - Total: 5-7 problems
+
+**Day 3: Two Pointers**
+- Topics: Two pointer technique, opposite direction, same direction
+- Practice:
+  - Easy: Valid Palindrome, Move Zeroes
+  - Medium: 3Sum, Container With Most Water, Trapping Rain Water
+  - Total: 5-7 problems
+
+**Day 4: String Basics**
+- Topics: String manipulation, character arrays, string builder
+- Practice:
+  - Easy: Reverse String, Valid Anagram, First Unique Character
+  - Medium: Longest Substring Without Repeating Characters, Group Anagrams
+  - Total: 5-7 problems
+
+**Day 5: String Advanced**
+- Topics: String matching, pattern matching
+- Practice:
+  - Easy: Implement strStr()
+  - Medium: Longest Palindromic Substring, Zigzag Conversion
+  - Hard: Minimum Window Substring
+  - Total: 5-7 problems
+
+**Day 6: Matrix/2D Arrays**
+- Topics: Matrix traversal, spiral order, rotation
+- Practice:
+  - Easy: Transpose Matrix
+  - Medium: Spiral Matrix, Rotate Image, Set Matrix Zeroes, Search a 2D Matrix
+  - Total: 5-7 problems
+
+**Day 7: Review & Contest**
+- Review all Week 1 topics
+- Solve 1 contest-style problem from each topic
+- Total: 5-7 mixed difficulty problems
+
+---
+
+### Week 2: Searching & Sorting
+
+**Day 8: Binary Search Basics**
+- Topics: Binary search on sorted arrays, search variations
+- Practice:
+  - Easy: Binary Search, First Bad Version
+  - Medium: Search in Rotated Sorted Array, Find Peak Element
+  - Total: 5-7 problems
+
+**Day 9: Binary Search Advanced**
+- Topics: Binary search on answer, search in 2D
+- Practice:
+  - Medium: Koko Eating Bananas, Minimum in Rotated Sorted Array, Search a 2D Matrix II
+  - Hard: Median of Two Sorted Arrays
+  - Total: 5-7 problems
+
+**Day 10: Sorting Algorithms**
+- Topics: QuickSort, MergeSort, HeapSort, Counting Sort
+- Practice:
+  - Easy: Sort Colors
+  - Medium: Merge Intervals, Sort an Array, Largest Number
+  - Total: 5-7 problems (implement sorting from scratch)
+
+**Day 11: Sorting Applications**
+- Topics: Custom comparators, sorting with multiple criteria
+- Practice:
+  - Medium: Meeting Rooms II, Insert Interval, Non-overlapping Intervals
+  - Hard: Merge K Sorted Lists
+  - Total: 5-7 problems
+
+**Day 12: Hashing - HashMap & HashSet**
+- Topics: Hash tables, collision handling, hash functions
+- Practice:
+  - Easy: Contains Duplicate, Valid Anagram
+  - Medium: Top K Frequent Elements, Longest Consecutive Sequence
+  - Total: 5-7 problems
+
+**Day 13: Hashing Advanced**
+- Topics: Custom hash keys, frequency maps
+- Practice:
+  - Medium: 4Sum II, Contiguous Array, Subarray Sum Equals K
+  - Hard: Substring with Concatenation of All Words
+  - Total: 5-7 problems
+
+**Day 14: Review & Contest**
+- Review all Week 2 topics
+- Solve mixed problems combining searching, sorting, and hashing
+- Total: 5-7 mixed difficulty problems
+
+---
+
+### Week 3: Linked Lists & Stacks & Queues
+
+**Day 15: Linked List Basics**
+- Topics: Singly linked list, doubly linked list, operations
+- Practice:
+  - Easy: Reverse Linked List, Middle of Linked List, Delete Node
+  - Medium: Remove Nth Node From End, Reorder List
+  - Total: 5-7 problems
+
+**Day 16: Linked List Advanced**
+- Topics: Fast & slow pointers, cycle detection, intersection
+- Practice:
+  - Easy: Linked List Cycle
+  - Medium: Linked List Cycle II, Intersection of Two Linked Lists, Add Two Numbers
+  - Total: 5-7 problems
+
+**Day 17: Linked List Complex Operations**
+- Topics: Merge, sort, partition linked lists
+- Practice:
+  - Easy: Merge Two Sorted Lists, Palindrome Linked List
+  - Medium: Sort List, Partition List
+  - Hard: Reverse Nodes in k-Group
+  - Total: 5-7 problems
+
+**Day 18: Stack Basics & Applications**
+- Topics: Stack operations, monotonic stack, expression evaluation
+- Practice:
+  - Easy: Valid Parentheses, Implement Stack using Queues
+  - Medium: Min Stack, Daily Temperatures, Evaluate Reverse Polish Notation
+  - Total: 5-7 problems
+
+**Day 19: Queue & Deque**
+- Topics: Queue operations, circular queue, deque, monotonic queue
+- Practice:
+  - Easy: Implement Queue using Stacks
+  - Medium: Design Circular Queue, Sliding Window Maximum
+  - Total: 5-7 problems
+
+**Day 20: Stack & Queue Advanced**
+- Topics: Next greater element, histogram problems
+- Practice:
+  - Medium: Next Greater Element II, Largest Rectangle in Histogram
+  - Hard: Maximal Rectangle, Trapping Rain Water II
+  - Total: 5-7 problems
+
+**Day 21: Review & Contest**
+- Review all Week 3 topics
+- Solve mixed problems
+- Total: 5-7 mixed difficulty problems
+
+---
+
+## Phase 2: Core Data Structures (Days 22-45)
+
+### Week 4: Trees - Part 1
+
+**Day 22: Binary Tree Basics**
+- Topics: Tree traversals (inorder, preorder, postorder), tree construction
+- Practice:
+  - Easy: Maximum Depth, Invert Binary Tree, Symmetric Tree
+  - Medium: Binary Tree Level Order Traversal, Construct Binary Tree from Preorder and Inorder
+  - Total: 5-7 problems
+
+**Day 23: Binary Tree DFS**
+- Topics: Recursive and iterative DFS, path problems
+- Practice:
+  - Easy: Path Sum, Same Tree
+  - Medium: Path Sum II, Binary Tree Right Side View, Flatten Binary Tree
+  - Total: 5-7 problems
+
+**Day 24: Binary Tree BFS**
+- Topics: Level order traversal, zigzag traversal
+- Practice:
+  - Medium: Binary Tree Zigzag Level Order, Average of Levels, Binary Tree Level Order Traversal II
+  - Total: 5-7 problems
+
+**Day 25: Binary Search Tree (BST)**
+- Topics: BST properties, search, insert, delete
+- Practice:
+  - Easy: Search in BST, Minimum Distance Between BST Nodes
+  - Medium: Validate BST, Kth Smallest Element in BST, Delete Node in BST
+  - Total: 5-7 problems
+
+**Day 26: BST Advanced**
+- Topics: BST iterator, conversion, balancing
+- Practice:
+  - Medium: BST Iterator, Convert Sorted Array to BST, Inorder Successor in BST
+  - Hard: Recover Binary Search Tree
+  - Total: 5-7 problems
+
+**Day 27: Tree Advanced Problems**
+- Topics: Lowest common ancestor, serialization
+- Practice:
+  - Medium: Lowest Common Ancestor of BST, Serialize and Deserialize BST
+  - Hard: Binary Tree Maximum Path Sum, Serialize and Deserialize Binary Tree
+  - Total: 5-7 problems
+
+**Day 28: Review & Contest**
+- Review all Week 4 topics
+- Solve mixed tree problems
+- Total: 5-7 mixed difficulty problems
+
+---
+
+### Week 5: Trees - Part 2 & Heaps
+
+**Day 29: Trie (Prefix Tree)**
+- Topics: Trie construction, word search, autocomplete
+- Practice:
+  - Medium: Implement Trie, Design Add and Search Words Data Structure
+  - Hard: Word Search II, Longest Word in Dictionary
+  - Total: 5-7 problems
+
+**Day 30: Segment Tree & Fenwick Tree**
+- Topics: Range queries, range updates
+- Practice:
+  - Medium: Range Sum Query - Mutable, Count of Smaller Numbers After Self
+  - Hard: Range Sum Query 2D - Mutable
+  - Total: 4-5 problems
+
+**Day 31: Heap (Priority Queue) Basics**
+- Topics: Min heap, max heap, heapify
+- Practice:
+  - Easy: Kth Largest Element, Last Stone Weight
+  - Medium: Top K Frequent Elements, Kth Largest Element in Stream
+  - Total: 5-7 problems
+
+**Day 32: Heap Advanced**
+- Topics: K-way merge, median finding
+- Practice:
+  - Medium: Merge K Sorted Lists, Find K Pairs with Smallest Sums
+  - Hard: Find Median from Data Stream, Sliding Window Median
+  - Total: 5-7 problems
+
+**Day 33: Union Find (Disjoint Set)**
+- Topics: Union by rank, path compression
+- Practice:
+  - Medium: Number of Provinces, Redundant Connection, Accounts Merge
+  - Hard: Number of Islands II, Smallest String With Swaps
+  - Total: 5-7 problems
+
+**Day 34: Advanced Data Structures**
+- Topics: LRU Cache, LFU Cache, Design problems
+- Practice:
+  - Medium: LRU Cache, Design Twitter
+  - Hard: LFU Cache, All O'one Data Structure
+  - Total: 4-5 problems
+
+**Day 35: Review & Contest**
+- Review all Week 5 topics
+- Solve mixed problems
+- Total: 5-7 mixed difficulty problems
+
+---
+
+### Week 6: Graphs - Part 1
+
+**Day 36: Graph Representation & Traversal**
+- Topics: Adjacency list/matrix, DFS, BFS
+- Practice:
+  - Easy: Find the Town Judge
+  - Medium: Number of Islands, Clone Graph, All Paths From Source to Target
+  - Total: 5-7 problems
+
+**Day 37: Graph DFS Applications**
+- Topics: Cycle detection, topological sort (DFS-based)
+- Practice:
+  - Medium: Course Schedule, Course Schedule II, All Paths from Source Lead to Destination
+  - Total: 5-7 problems
+
+**Day 38: Graph BFS Applications**
+- Topics: Shortest path in unweighted graphs, level-based problems
+- Practice:
+  - Medium: Word Ladder, Minimum Knight Moves, Shortest Path in Binary Matrix
+  - Total: 5-7 problems
+
+**Day 39: Shortest Path Algorithms**
+- Topics: Dijkstra's algorithm, Bellman-Ford
+- Practice:
+  - Medium: Network Delay Time, Cheapest Flights Within K Stops, Path with Maximum Probability
+  - Total: 5-7 problems
+
+**Day 40: Minimum Spanning Tree**
+- Topics: Kruskal's algorithm, Prim's algorithm
+- Practice:
+  - Medium: Min Cost to Connect All Points, Connecting Cities With Minimum Cost
+  - Hard: Optimize Water Distribution in a Village
+  - Total: 4-5 problems
+
+**Day 41: Advanced Graph Algorithms**
+- Topics: Strongly connected components, articulation points, bridges
+- Practice:
+  - Medium: Critical Connections in a Network
+  - Hard: Reconstruct Itinerary, Find the City With Smallest Number of Neighbors
+  - Total: 4-5 problems
+
+**Day 42: Review & Contest**
+- Review all Week 6 topics
+- Solve mixed graph problems
+- Total: 5-7 mixed difficulty problems
+
+---
+
+## Phase 3: Advanced Techniques (Days 43-70)
+
+### Week 7: Dynamic Programming - Part 1
+
+**Day 43: DP Fundamentals**
+- Topics: Memoization vs tabulation, 1D DP
+- Practice:
+  - Easy: Climbing Stairs, Fibonacci Number
+  - Medium: House Robber, Decode Ways, Coin Change
+  - Total: 5-7 problems
+
+**Day 44: DP on Strings**
+- Topics: Longest common subsequence, edit distance
+- Practice:
+  - Medium: Longest Palindromic Substring, Longest Common Subsequence
+  - Hard: Edit Distance, Distinct Subsequences
+  - Total: 5-7 problems
+
+**Day 45: DP on Arrays**
+- Topics: Maximum subarray, subsequence problems
+- Practice:
+  - Medium: Longest Increasing Subsequence, Maximum Product Subarray, Wiggle Subsequence
+  - Total: 5-7 problems
+
+**Day 46: 2D DP**
+- Topics: Grid-based DP, matrix chain multiplication
+- Practice:
+  - Medium: Unique Paths, Unique Paths II, Minimum Path Sum
+  - Hard: Dungeon Game, Cherry Pickup
+  - Total: 5-7 problems
+
+**Day 47: Knapsack Problems**
+- Topics: 0/1 knapsack, unbounded knapsack, subset sum
+- Practice:
+  - Medium: Partition Equal Subset Sum, Target Sum, Coin Change 2
+  - Hard: Ones and Zeroes
+  - Total: 5-7 problems
+
+**Day 48: DP on Trees**
+- Topics: Tree DP, diameter, path problems
+- Practice:
+  - Medium: House Robber III, Binary Tree Cameras
+  - Hard: Binary Tree Maximum Path Sum, Distribute Coins in Binary Tree
+  - Total: 5-7 problems
+
+**Day 49: Review & Contest**
+- Review all Week 7 topics
+- Solve mixed DP problems
+- Total: 5-7 mixed difficulty problems
+
+---
+
+### Week 8: Dynamic Programming - Part 2
+
+**Day 50: Stock Problems**
+- Topics: State machine DP, transaction limits
+- Practice:
+  - Easy: Best Time to Buy and Sell Stock
+  - Medium: Best Time to Buy and Sell Stock II, III, with Cooldown, with Transaction Fee
+  - Hard: Best Time to Buy and Sell Stock IV
+  - Total: 6 problems
+
+**Day 51: Interval DP**
+- Topics: Breaking problems into subproblems
+- Practice:
+  - Medium: Palindromic Substrings, Longest Palindromic Subsequence
+  - Hard: Burst Balloons, Minimum Cost Tree From Leaf Values
+  - Total: 5-7 problems
+
+**Day 52: Bitmask DP**
+- Topics: Using bitmasks for state representation
+- Practice:
+  - Medium: Partition to K Equal Sum Subsets
+  - Hard: Shortest Path Visiting All Nodes, Maximum Students Taking Exam
+  - Total: 4-5 problems
+
+**Day 53: DP Optimization Techniques**
+- Topics: Space optimization, rolling arrays, monotonic queue optimization
+- Practice:
+  - Medium: Best Team With No Conflicts
+  - Hard: Frog Jump, Minimum Difficulty of a Job Schedule
+  - Total: 5-7 problems
+
+**Day 54: Game Theory DP**
+- Topics: Minimax, optimal strategy
+- Practice:
+  - Medium: Stone Game, Predict the Winner
+  - Hard: Stone Game II, Stone Game III
+  - Total: 5-7 problems
+
+**Day 55: DP Hard Problems**
+- Topics: Complex state transitions, multiple dimensions
+- Practice:
+  - Hard: Regular Expression Matching, Wildcard Matching, Interleaving String, Scramble String
+  - Total: 4-5 problems
+
+**Day 56: Review & Contest**
+- Review all Week 8 topics
+- Solve mixed advanced DP problems
+- Total: 5-7 mixed difficulty problems
+
+---
+
+### Week 9: Backtracking & Recursion
+
+**Day 57: Backtracking Basics**
+- Topics: Backtracking template, decision trees
+- Practice:
+  - Medium: Subsets, Subsets II, Permutations, Permutations II
+  - Total: 5-7 problems
+
+**Day 58: Combination & Partition**
+- Topics: Combination sum, palindrome partitioning
+- Practice:
+  - Medium: Combination Sum, Combination Sum II, Combination Sum III, Palindrome Partitioning
+  - Total: 5-7 problems
+
+**Day 59: String Backtracking**
+- Topics: Letter combinations, IP addresses, word break
+- Practice:
+  - Medium: Letter Combinations of Phone Number, Generate Parentheses, Restore IP Addresses
+  - Total: 5-7 problems
+
+**Day 60: Board & Matrix Backtracking**
+- Topics: Word search, N-Queens
+- Practice:
+  - Medium: Word Search, Letter Tile Possibilities
+  - Hard: Word Search II, N-Queens, N-Queens II
+  - Total: 5-7 problems
+
+**Day 61: Advanced Backtracking**
+- Topics: Sudoku solver, expression builders
+- Practice:
+  - Medium: Beautiful Arrangement
+  - Hard: Sudoku Solver, Remove Invalid Parentheses, Expression Add Operators
+  - Total: 4-5 problems
+
+**Day 62: Divide and Conquer**
+- Topics: Merge sort, quick sort applications
+- Practice:
+  - Medium: Sort an Array, Kth Largest Element, Different Ways to Add Parentheses
+  - Hard: Count of Smaller Numbers After Self
+  - Total: 5-7 problems
+
+**Day 63: Review & Contest**
+- Review all Week 9 topics
+- Solve mixed backtracking problems
+- Total: 5-7 mixed difficulty problems
+
+---
+
+### Week 10: Greedy & Advanced Topics
+
+**Day 64: Greedy Basics**
+- Topics: Activity selection, greedy choice property
+- Practice:
+  - Easy: Assign Cookies, Lemonade Change
+  - Medium: Jump Game, Jump Game II, Gas Station
+  - Total: 5-7 problems
+
+**Day 65: Greedy on Arrays**
+- Topics: Array manipulation, optimization
+- Practice:
+  - Medium: Maximum Subarray, Non-overlapping Intervals, Minimum Number of Arrows
+  - Total: 5-7 problems
+
+**Day 66: Greedy on Strings**
+- Topics: String construction, lexicographic problems
+- Practice:
+  - Medium: Remove K Digits, Remove Duplicate Letters, Partition Labels
+  - Hard: Create Maximum Number
+  - Total: 5-7 problems
+
+**Day 67: Two Pointers Advanced**
+- Topics: Multi-pointer techniques, Dutch national flag
+- Practice:
+  - Medium: Sort Colors, 3Sum Closest, 4Sum
+  - Hard: Trapping Rain Water, Minimum Window Substring
+  - Total: 5-7 problems
+
+**Day 68: Bit Manipulation**
+- Topics: Bitwise operations, tricks, XOR applications
+- Practice:
+  - Easy: Single Number, Number of 1 Bits, Reverse Bits
+  - Medium: Single Number II, Single Number III, Bitwise AND of Numbers Range
+  - Total: 5-7 problems
+
+**Day 69: Math & Number Theory**
+- Topics: Prime numbers, GCD, LCM, modular arithmetic
+- Practice:
+  - Easy: Palindrome Number, Roman to Integer
+  - Medium: Pow(x, n), Sqrt(x), Integer to Roman, Factorial Trailing Zeroes
+  - Total: 5-7 problems
+
+**Day 70: Review & Contest**
+- Review all Week 10 topics
+- Solve mixed greedy and advanced problems
+- Total: 5-7 mixed difficulty problems
+
+---
+
+## Phase 4: Mastery & Interview Prep (Days 71-90)
+
+### Week 11: System Design Fundamentals
+
+**Day 71: Design Patterns in DSA**
+- Topics: Sliding window, two pointers pattern recognition
+- Practice: 
+  - Identify patterns in previous problems
+  - Solve 5-7 problems using pattern recognition
+
+**Day 72: Complexity Analysis Deep Dive**
+- Topics: Time complexity analysis, space complexity, amortized analysis
+- Practice:
+  - Analyze complexity of all major algorithms learned
+  - Solve 5-7 problems focusing on optimization
+
+**Day 73: Data Structure Design**
+- Topics: Designing custom data structures
+- Practice:
+  - Medium: Design HashMap, Design HashSet, Implement Trie
+  - Hard: Design In-Memory File System, LRU Cache, LFU Cache
+  - Total: 5-7 problems
+
+**Day 74: Iterator & Stream Design**
+- Topics: Lazy evaluation, generators
+- Practice:
+  - Medium: Flatten Nested List Iterator, Peeking Iterator, Zigzag Iterator
+  - Hard: Flatten 2D Vector, Binary Search Tree Iterator
+  - Total: 5-7 problems
+
+**Day 75: SQL & Database Problems**
+- Topics: Joins, aggregations, window functions
+- Practice:
+  - Solve 10-12 SQL problems on LeetCode
+  - Focus on medium and hard difficulty
+
+**Day 76: Object-Oriented Design**
+- Topics: Design parking lot, library system, online shopping
+- Practice:
+  - Design 3-4 systems with class diagrams
+  - Implement one complete system in code
+
+**Day 77: Review & Mock Interview**
+- Complete mock interview (2 DSA problems)
+- Review solutions and optimize
+- Time management practice
+
+---
+
+### Week 12: Company-Specific Patterns
+
+**Day 78: Google-Style Problems**
+- Focus: Arrays, strings, trees, graphs
+- Practice:
+  - Hard: Minimum Window Substring, Longest Substring with At Most K Distinct Characters
+  - Total: 5-7 Google tagged problems
+
+**Day 79: Meta-Style Problems**
+- Focus: Trees, graphs, DP, design
+- Practice:
+  - Medium/Hard: Binary Tree Vertical Order Traversal, Remove Invalid Parentheses
+  - Total: 5-7 Meta tagged problems
+
+**Day 80: Amazon-Style Problems**
+- Focus: Arrays, strings, trees, optimization
+- Practice:
+  - Medium/Hard: Merge K Sorted Lists, Top K Frequent Words
+  - Total: 5-7 Amazon tagged problems
+
+**Day 81: Microsoft-Style Problems**
+- Focus: DP, graphs, design
+- Practice:
+  - Medium/Hard: Word Break II, Clone Graph
+  - Total: 5-7 Microsoft tagged problems
+
+**Day 82: Apple-Style Problems**
+- Focus: Arrays, strings, linked lists
+- Practice:
+  - Medium/Hard: LRU Cache, Product of Array Except Self
+  - Total: 5-7 Apple tagged problems
+
+**Day 83: Netflix & Uber-Style Problems**
+- Focus: Design, system optimization
+- Practice:
+  - Medium/Hard: Design Search Autocomplete System, Design Rate Limiter
+  - Total: 5-7 problems
+
+**Day 84: Review & Mock Interview**
+- Complete mock interview (2-3 DSA problems)
+- Company-specific behavioral prep
+- Review weak areas
+
+---
+
+### Week 13: Final Preparation
+
+**Day 85: Top 50 Interview Problems**
+- Solve or review the most frequently asked problems
+- Focus on problem-solving speed
+- Total: 10-12 problems
+
+**Day 86: Hard Problems Marathon**
+- Solve only hard difficulty problems
+- Focus on breaking down complex problems
+- Total: 5-7 hard problems
+
+**Day 87: Speed Round**
+- Solve easy and medium problems under time pressure
+- Target: 20 minutes for medium, 10 for easy
+- Total: 8-10 problems
+
+**Day 88: Weak Area Focus**
+- Identify your 3 weakest topics
+- Deep dive and solve 10-12 problems from those topics
+
+**Day 89: Mock Interview Day**
+- Complete 2 full mock interviews (4-6 problems total)
+- Practice explaining your approach
+- Work on communication skills
+
+**Day 90: Final Review**
+- Review all notes and key concepts
+- Review your solved problems list
+- Relax and prepare mentally
+
+---
+
+## Additional Guidelines
+
+### Daily Routine:
+1. **Morning (2 hours)**: Solve 3-4 new problems
+2. **Afternoon (1 hour)**: Review and optimize previous solutions
+3. **Evening (1 hour)**: Study theory, read editorials, watch solution videos
+
+### Weekly Goals:
+- Solve 35-50 problems per week
+- Review 10-15 old problems
+- Complete 1 mock interview
+- Maintain a problem-solving journal
+
+### Resources:
+- **Platforms**: LeetCode, HackerRank, CodeForces, InterviewBit
+- **Books**: Cracking the Coding Interview, Elements of Programming Interviews
+- **YouTube**: NeetCode, Abdul Bari, Back To Back SWE
+- **Practice**: Participate in weekly contests on LeetCode
+
+### Success Metrics:
+- Solve 500+ problems across all difficulty levels
+- Easy: 150+ problems
+- Medium: 300+ problems  
+- Hard: 50+ problems
+- Maintain 70%+ contest success rate
+
+### Interview Preparation Tips:
+1. Always think out loud during problem-solving
+2. Start with brute force, then optimize
+3. Analyze time and space complexity
+4. Write clean, readable code
+5. Test with edge cases
+6. Practice explaining your thought process
+
+---
+
+## Problem Distribution Summary
+
+- **Arrays & Strings**: 100+ problems
+- **Linked Lists**: 40+ problems
+- **Stacks & Queues**: 30+ problems
+- **Trees**: 80+ problems
+- **Graphs**: 60+ problems
+- **Dynamic Programming**: 90+ problems
+- **Backtracking**: 40+ problems
+- **Greedy**: 30+ problems
+- **Others**: 30+ problems
+
+**Total**: 500+ problems in 90 days
+
+Good luck with your FAANG preparation! Stay consistent, track your progress, and don't give up.
